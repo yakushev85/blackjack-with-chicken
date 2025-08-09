@@ -85,6 +85,10 @@ rooster_disapear_time = 0.5
 rat_apear_percent = 35
 chick_apear_percent = 40
 
+[node name="WoodenBg2" type="Sprite2D" parent="."]
+position = Vector2(1273, 350)
+texture = ExtResource("1")
+
 [node name="WoodenBg" type="Sprite2D" parent="."]
 position = Vector2(513, 350)
 texture = ExtResource("1")
@@ -92,16 +96,16 @@ texture = ExtResource("1")
 [node name="ControlsUI" type="Node2D" parent="."]
 
 [node name="ChickenEggsPanel" type="Panel" parent="ControlsUI"]
-offset_left = 901.0
+offset_left = 1029.0
 offset_top = 7.0
-offset_right = 1016.0
+offset_right = 1144.0
 offset_bottom = 119.0
 theme_override_styles/panel = SubResource("2")
 
 [node name="PlayerEggsPanel" type="Panel" parent="ControlsUI"]
-offset_left = 901.0
+offset_left = 1029.0
 offset_top = 480.0
-offset_right = 1016.0
+offset_right = 1144.0
 offset_bottom = 590.0
 theme_override_styles/panel = SubResource("2")
 
@@ -113,11 +117,11 @@ offset_bottom = 590.0
 theme_override_styles/panel = SubResource("2")
 
 [node name="ChickenEggs" type="Sprite2D" parent="ControlsUI"]
-position = Vector2(959, 63)
+position = Vector2(1087, 63)
 texture = ExtResource("2")
 
 [node name="PlayerEggs" type="Sprite2D" parent="ControlsUI"]
-position = Vector2(959, 535)
+position = Vector2(1087, 535)
 texture = ExtResource("2")
 
 [node name="PlayerGrains" type="Sprite2D" parent="ControlsUI"]
@@ -125,9 +129,9 @@ position = Vector2(65, 535)
 texture = ExtResource("5")
 
 [node name="ChickenEggsLabel" type="Label" parent="ControlsUI"]
-offset_left = 844.0
+offset_left = 972.0
 offset_top = 20.0
-offset_right = 897.0
+offset_right = 1025.0
 offset_bottom = 100.0
 theme_override_fonts/font = SubResource("1")
 theme_override_font_sizes/font_size = 30
@@ -136,9 +140,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="PlayerEggsLabel" type="Label" parent="ControlsUI"]
-offset_left = 844.0
+offset_left = 972.0
 offset_top = 495.0
-offset_right = 897.0
+offset_right = 1025.0
 offset_bottom = 575.0
 theme_override_fonts/font = SubResource("1")
 theme_override_font_sizes/font_size = 30
@@ -160,17 +164,17 @@ vertical_alignment = 1
 [node name="AllButtons" type="Node2D" parent="ControlsUI"]
 
 [node name="HitButton" type="Button" parent="ControlsUI/AllButtons"]
-offset_left = 780.0
+offset_left = 908.0
 offset_top = 350.0
-offset_right = 880.0
+offset_right = 1008.0
 offset_bottom = 450.0
 theme = SubResource("4")
 text = "Hit"
 
 [node name="StandButton" type="Button" parent="ControlsUI/AllButtons"]
-offset_left = 900.0
+offset_left = 1028.0
 offset_top = 350.0
-offset_right = 1007.0
+offset_right = 1135.0
 offset_bottom = 450.0
 theme = SubResource("4")
 text = "Stand"

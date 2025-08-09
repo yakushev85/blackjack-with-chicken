@@ -247,7 +247,7 @@ func get_cards_sum(acards):
 	return rsum
 
 
-func add_bid(bid_holder, bid_index, bit_type, start_x=500, start_y=0):
+func add_bid(bid_holder, bid_index, bit_type, start_x=628, start_y=0):
 	var bid_item = bit_type.instantiate()
 	bid_item.position.x = start_x
 	bid_item.position.y = start_y

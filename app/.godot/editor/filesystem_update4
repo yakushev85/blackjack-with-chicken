@@ -1,3 +1,7 @@
 res://default_bus_layout.tres
 res://default_env.tres
 res://GameTable.tscn
+res://StartScreen.tscn
+res://FinishScreen.tscn
+res://GameTable.gd
+res://export_presets.cfg

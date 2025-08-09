@@ -36,12 +36,13 @@ script = ExtResource("3")
 
 [node name="BgSprite" type="Sprite2D" parent="."]
 position = Vector2(512, 132)
+scale = Vector2(1.3, 1.3)
 texture = ExtResource("1")
 
 [node name="RestartButton" type="Button" parent="."]
-offset_left = 350.0
+offset_left = 442.0
 offset_top = 500.0
-offset_right = 650.0
+offset_right = 742.0
 offset_bottom = 560.0
 theme_override_fonts/font = SubResource("1")
 theme_override_font_sizes/font_size = 35
@@ -50,7 +51,7 @@ icon_alignment = 1
 
 [node name="WinLabel" type="Label" parent="."]
 offset_top = 30.0
-offset_right = 1023.0
+offset_right = 1150.0
 offset_bottom = 82.0
 theme_override_fonts/font = SubResource("2")
 theme_override_font_sizes/font_size = 60
@@ -60,7 +61,7 @@ vertical_alignment = 1
 
 [node name="GenLabel" type="Label" parent="."]
 offset_top = 30.0
-offset_right = 1023.0
+offset_right = 1150.0
 offset_bottom = 82.0
 theme_override_fonts/font = SubResource("2")
 theme_override_font_sizes/font_size = 60
