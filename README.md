@@ -7,7 +7,7 @@ https://yakushev85.github.io/Blackjack%20with%20Rooster.html
 
 # Requirements
 
-Godot Engine v 4.4.1
+Godot Engine v 4.5
 
 # Export to HTML
 
