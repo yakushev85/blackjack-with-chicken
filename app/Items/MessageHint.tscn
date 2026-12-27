@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://cucpihfivlm1o"]
+[gd_scene format=3 uid="uid://cucpihfivlm1o"]
 
 [ext_resource type="FontFile" uid="uid://dbmymvpiyrf54" path="res://assets/fonts/WigglyCurvesRegular.ttf" id="1"]
 [ext_resource type="Script" uid="uid://fkelype8h7pa" path="res://Items/MessageHint.gd" id="2"]
@@ -8,6 +8,15 @@ fallbacks = Array[Font]([ExtResource("1"), ExtResource("1")])
 subpixel_positioning = 0
 msdf_pixel_range = 14
 msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -24,6 +33,15 @@ fallbacks = Array[Font]([ExtResource("1"), ExtResource("1")])
 subpixel_positioning = 0
 msdf_pixel_range = 14
 msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -40,6 +58,15 @@ fallbacks = Array[Font]([ExtResource("1"), ExtResource("1")])
 subpixel_positioning = 0
 msdf_pixel_range = 14
 msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -51,10 +78,10 @@ cache/0/32/0/underline_position = 0.0
 cache/0/32/0/underline_thickness = 0.0
 cache/0/32/0/scale = 1.0
 
-[node name="MessageHint" type="Node2D"]
+[node name="MessageHint" type="Node2D" unique_id=1397643608]
 script = ExtResource("2")
 
-[node name="DamageLabel" type="Label" parent="."]
+[node name="DamageLabel" type="Label" parent="." unique_id=1951970929]
 offset_right = 40.0
 offset_bottom = 14.0
 theme_override_colors/font_color = Color(1, 0, 0, 0.776471)
@@ -64,7 +91,7 @@ text = "- 999 hp"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="HealLabel" type="Label" parent="."]
+[node name="HealLabel" type="Label" parent="." unique_id=1270118973]
 offset_right = 40.0
 offset_bottom = 14.0
 theme_override_colors/font_color = Color(0.160784, 0.431373, 0.854902, 1)
@@ -74,7 +101,7 @@ text = "+ 999 hp"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="RewardLabel" type="Label" parent="."]
+[node name="RewardLabel" type="Label" parent="." unique_id=1140000671]
 offset_right = 40.0
 offset_bottom = 14.0
 theme_override_colors/font_color = Color(0.901961, 0.886275, 0.109804, 1)

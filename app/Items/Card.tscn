@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3 uid="uid://birno5frhhsj6"]
+[gd_scene format=3 uid="uid://birno5frhhsj6"]
 
 [ext_resource type="FontFile" uid="uid://b6jcjwe8rogn2" path="res://assets/fonts/Cards-LVMG.ttf" id="1"]
 [ext_resource type="FontFile" uid="uid://dbmymvpiyrf54" path="res://assets/fonts/WigglyCurvesRegular.ttf" id="2"]
@@ -22,6 +22,15 @@ fallbacks = Array[Font]([ExtResource("2"), ExtResource("2")])
 subpixel_positioning = 0
 msdf_pixel_range = 14
 msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -38,6 +47,15 @@ fallbacks = Array[Font]([ExtResource("1"), ExtResource("1")])
 subpixel_positioning = 0
 msdf_pixel_range = 14
 msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -54,6 +72,15 @@ fallbacks = Array[Font]([ExtResource("1"), ExtResource("1")])
 subpixel_positioning = 0
 msdf_pixel_range = 14
 msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -82,25 +109,34 @@ fallbacks = Array[Font]([ExtResource("4"), ExtResource("4")])
 subpixel_positioning = 0
 msdf_pixel_range = 14
 msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
 cache/0/16/0/underline_thickness = 0.0
 cache/0/16/0/scale = 1.0
 
-[node name="Card" type="Node2D"]
+[node name="Card" type="Node2D" unique_id=533439941]
 script = ExtResource("3")
 
-[node name="BgCard" type="Panel" parent="."]
+[node name="BgCard" type="Panel" parent="." unique_id=1561988812]
 offset_left = -50.0
 offset_top = -75.0
 offset_right = 50.0
 offset_bottom = 75.0
 theme_override_styles/panel = SubResource("4")
 
-[node name="Labels" type="Node2D" parent="."]
+[node name="Labels" type="Node2D" parent="." unique_id=478616527]
 
-[node name="TopCardDigitLabel" type="Label" parent="Labels"]
+[node name="TopCardDigitLabel" type="Label" parent="Labels" unique_id=394938209]
 offset_left = -45.0
 offset_top = -70.0
 offset_right = -30.0
@@ -112,7 +148,7 @@ text = "9"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="BottomCardDigitLabel" type="Label" parent="Labels"]
+[node name="BottomCardDigitLabel" type="Label" parent="Labels" unique_id=1326332798]
 offset_left = 45.0
 offset_top = 70.0
 offset_right = 60.0
@@ -125,7 +161,7 @@ text = "9"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="TopCardSymLabel" type="Label" parent="Labels"]
+[node name="TopCardSymLabel" type="Label" parent="Labels" unique_id=1852600804]
 offset_left = -45.0
 offset_top = -50.0
 offset_right = -30.0
@@ -137,7 +173,7 @@ text = "2"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="BottomCardSymLabel" type="Label" parent="Labels"]
+[node name="BottomCardSymLabel" type="Label" parent="Labels" unique_id=1725213782]
 offset_left = 45.0
 offset_top = 50.0
 offset_right = 60.0
@@ -150,7 +186,7 @@ text = "2"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="CenterCardSymLabel" type="Label" parent="Labels"]
+[node name="CenterCardSymLabel" type="Label" parent="Labels" unique_id=34336289]
 offset_left = -41.0
 offset_top = -67.0
 offset_right = 43.0
@@ -162,17 +198,17 @@ text = "2"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="BackCard" type="Node2D" parent="."]
+[node name="BackCard" type="Node2D" parent="." unique_id=831890230]
 position = Vector2(-50, -65)
 
-[node name="BackBgPanel" type="Panel" parent="BackCard"]
+[node name="BackBgPanel" type="Panel" parent="BackCard" unique_id=972242533]
 offset_left = 5.0
 offset_top = -5.0
 offset_right = 95.0
 offset_bottom = 135.0
 theme_override_styles/panel = SubResource("6")
 
-[node name="BackCardLabel" type="Label" parent="BackCard"]
+[node name="BackCardLabel" type="Label" parent="BackCard" unique_id=1473542753]
 offset_top = 2.0
 offset_right = 100.0
 offset_bottom = 153.0

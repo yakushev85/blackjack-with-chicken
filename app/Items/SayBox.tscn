@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://dk6m8l8vmd123"]
+[gd_scene format=3 uid="uid://dk6m8l8vmd123"]
 
 [ext_resource type="FontFile" uid="uid://dbmymvpiyrf54" path="res://assets/fonts/WigglyCurvesRegular.ttf" id="1"]
 [ext_resource type="Script" uid="uid://bgb2volfo6j85" path="res://Items/SayBox.gd" id="2"]
@@ -14,6 +14,15 @@ fallbacks = Array[Font]([ExtResource("1"), ExtResource("1")])
 subpixel_positioning = 0
 msdf_pixel_range = 14
 msdf_size = 128
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -25,22 +34,22 @@ cache/0/28/0/underline_position = 0.0
 cache/0/28/0/underline_thickness = 0.0
 cache/0/28/0/scale = 1.0
 
-[node name="SayBox" type="Node2D"]
+[node name="SayBox" type="Node2D" unique_id=1591230123]
 script = ExtResource("2")
 
-[node name="Panel" type="Panel" parent="."]
+[node name="Panel" type="Panel" parent="." unique_id=1862790329]
 offset_left = 30.0
 offset_top = -75.0
 offset_right = 542.0
 offset_bottom = 21.0
 theme_override_styles/panel = SubResource("1")
 
-[node name="Polygon2D" type="Polygon2D" parent="."]
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=387378190]
 position = Vector2(-32, -320)
 color = Color(0.6, 0.6, 0.6, 0.835294)
 polygon = PackedVector2Array(68, 320, 32, 320, 68, 300)
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=1325147337]
 offset_left = 30.0
 offset_top = -75.0
 offset_right = 534.0

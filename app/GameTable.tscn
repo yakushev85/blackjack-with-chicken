@@ -1,4 +1,4 @@
-[gd_scene load_steps=23 format=3 uid="uid://34l2lf3074xv"]
+[gd_scene format=3 uid="uid://34l2lf3074xv"]
 
 [ext_resource type="Texture2D" uid="uid://b6x7kvq6uoci4" path="res://assets/bg/wooden_c.png" id="1"]
 [ext_resource type="Texture2D" uid="uid://5sbamyarcuh4" path="res://assets/icon/eggs2.png" id="2"]
@@ -26,6 +26,15 @@ corner_radius_bottom_left = 10
 
 [sub_resource type="FontFile" id="1"]
 fallbacks = Array[Font]([ExtResource("4")])
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -39,6 +48,15 @@ cache/0/30/0/scale = 1.0
 
 [sub_resource type="FontFile" id="3"]
 fallbacks = Array[Font]([ExtResource("4")])
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -74,7 +92,7 @@ _data = {
 &"Walk": SubResource("5")
 }
 
-[node name="GameTable" type="Node2D"]
+[node name="GameTable" type="Node2D" unique_id=971022372]
 script = ExtResource("7")
 card_item_type = ExtResource("6")
 player_bid_item_type = ExtResource("8")
@@ -85,50 +103,50 @@ rooster_disapear_time = 0.5
 rat_apear_percent = 35
 chick_apear_percent = 40
 
-[node name="WoodenBg2" type="Sprite2D" parent="."]
+[node name="WoodenBg2" type="Sprite2D" parent="." unique_id=1462028996]
 position = Vector2(1273, 350)
 texture = ExtResource("1")
 
-[node name="WoodenBg" type="Sprite2D" parent="."]
+[node name="WoodenBg" type="Sprite2D" parent="." unique_id=2078808778]
 position = Vector2(513, 350)
 texture = ExtResource("1")
 
-[node name="ControlsUI" type="Node2D" parent="."]
+[node name="ControlsUI" type="Node2D" parent="." unique_id=2082557461]
 
-[node name="ChickenEggsPanel" type="Panel" parent="ControlsUI"]
+[node name="ChickenEggsPanel" type="Panel" parent="ControlsUI" unique_id=852645486]
 offset_left = 1029.0
 offset_top = 7.0
 offset_right = 1144.0
 offset_bottom = 119.0
 theme_override_styles/panel = SubResource("2")
 
-[node name="PlayerEggsPanel" type="Panel" parent="ControlsUI"]
+[node name="PlayerEggsPanel" type="Panel" parent="ControlsUI" unique_id=513602756]
 offset_left = 1029.0
 offset_top = 480.0
 offset_right = 1144.0
 offset_bottom = 590.0
 theme_override_styles/panel = SubResource("2")
 
-[node name="PlayerGrainsPanel" type="Panel" parent="ControlsUI"]
+[node name="PlayerGrainsPanel" type="Panel" parent="ControlsUI" unique_id=1960421175]
 offset_left = 8.0
 offset_top = 480.0
 offset_right = 123.0
 offset_bottom = 590.0
 theme_override_styles/panel = SubResource("2")
 
-[node name="ChickenEggs" type="Sprite2D" parent="ControlsUI"]
+[node name="ChickenEggs" type="Sprite2D" parent="ControlsUI" unique_id=2146596652]
 position = Vector2(1087, 63)
 texture = ExtResource("2")
 
-[node name="PlayerEggs" type="Sprite2D" parent="ControlsUI"]
+[node name="PlayerEggs" type="Sprite2D" parent="ControlsUI" unique_id=1324934618]
 position = Vector2(1087, 535)
 texture = ExtResource("2")
 
-[node name="PlayerGrains" type="Sprite2D" parent="ControlsUI"]
+[node name="PlayerGrains" type="Sprite2D" parent="ControlsUI" unique_id=1877310218]
 position = Vector2(65, 535)
 texture = ExtResource("5")
 
-[node name="ChickenEggsLabel" type="Label" parent="ControlsUI"]
+[node name="ChickenEggsLabel" type="Label" parent="ControlsUI" unique_id=942388818]
 offset_left = 972.0
 offset_top = 20.0
 offset_right = 1025.0
@@ -139,7 +157,7 @@ text = "30"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="PlayerEggsLabel" type="Label" parent="ControlsUI"]
+[node name="PlayerEggsLabel" type="Label" parent="ControlsUI" unique_id=47479855]
 offset_left = 972.0
 offset_top = 495.0
 offset_right = 1025.0
@@ -150,7 +168,7 @@ text = "0"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="PlayerGrainsLabel" type="Label" parent="ControlsUI"]
+[node name="PlayerGrainsLabel" type="Label" parent="ControlsUI" unique_id=27721054]
 offset_left = 120.0
 offset_top = 495.0
 offset_right = 173.0
@@ -161,9 +179,9 @@ text = "30"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="AllButtons" type="Node2D" parent="ControlsUI"]
+[node name="AllButtons" type="Node2D" parent="ControlsUI" unique_id=433272734]
 
-[node name="HitButton" type="Button" parent="ControlsUI/AllButtons"]
+[node name="HitButton" type="Button" parent="ControlsUI/AllButtons" unique_id=638193820]
 offset_left = 908.0
 offset_top = 350.0
 offset_right = 1008.0
@@ -171,7 +189,7 @@ offset_bottom = 450.0
 theme = SubResource("4")
 text = "Hit"
 
-[node name="StandButton" type="Button" parent="ControlsUI/AllButtons"]
+[node name="StandButton" type="Button" parent="ControlsUI/AllButtons" unique_id=1295739353]
 offset_left = 1028.0
 offset_top = 350.0
 offset_right = 1135.0
@@ -179,7 +197,7 @@ offset_bottom = 450.0
 theme = SubResource("4")
 text = "Stand"
 
-[node name="BidButton" type="Button" parent="ControlsUI/AllButtons"]
+[node name="BidButton" type="Button" parent="ControlsUI/AllButtons" unique_id=1723168980]
 offset_left = 10.0
 offset_top = 350.0
 offset_right = 110.0
@@ -187,7 +205,7 @@ offset_bottom = 450.0
 theme = SubResource("4")
 text = "Bid"
 
-[node name="DoubleButton" type="Button" parent="ControlsUI/AllButtons"]
+[node name="DoubleButton" type="Button" parent="ControlsUI/AllButtons" unique_id=432253525]
 offset_left = 150.0
 offset_top = 350.0
 offset_right = 265.0
@@ -195,71 +213,69 @@ offset_bottom = 450.0
 theme = SubResource("4")
 text = "Double"
 
-[node name="PlayerBidHolder" type="Node2D" parent="."]
+[node name="PlayerBidHolder" type="Node2D" parent="." unique_id=905396384]
 position = Vector2(399, 540)
 
-[node name="ChickenBidHolder" type="Node2D" parent="."]
+[node name="ChickenBidHolder" type="Node2D" parent="." unique_id=262220591]
 position = Vector2(400, 80)
 
-[node name="ChickenCardHolder" type="Node2D" parent="."]
+[node name="ChickenCardHolder" type="Node2D" parent="." unique_id=1000299551]
 position = Vector2(390, 220)
 
-[node name="PlayerCardHolder" type="Node2D" parent="."]
+[node name="PlayerCardHolder" type="Node2D" parent="." unique_id=485403408]
 position = Vector2(390, 400)
 
-[node name="TimersGroup" type="Node2D" parent="."]
+[node name="TimersGroup" type="Node2D" parent="." unique_id=1929803664]
 
-[node name="MessageTimer" type="Timer" parent="TimersGroup"]
+[node name="MessageTimer" type="Timer" parent="TimersGroup" unique_id=392544217]
 wait_time = 2.0
 one_shot = true
 
-[node name="FinishRoundTimer" type="Timer" parent="TimersGroup"]
+[node name="FinishRoundTimer" type="Timer" parent="TimersGroup" unique_id=1455448174]
 wait_time = 4.0
 one_shot = true
 
-[node name="GameStepTimer" type="Timer" parent="TimersGroup"]
+[node name="GameStepTimer" type="Timer" parent="TimersGroup" unique_id=1987634105]
 one_shot = true
 
-[node name="RatTimer" type="Timer" parent="TimersGroup"]
+[node name="RatTimer" type="Timer" parent="TimersGroup" unique_id=1623443186]
 wait_time = 5.0
 one_shot = true
 
-[node name="ChickTimer" type="Timer" parent="TimersGroup"]
+[node name="ChickTimer" type="Timer" parent="TimersGroup" unique_id=790345115]
 wait_time = 3.0
 one_shot = true
 
-[node name="MessageHintHolder" type="Node2D" parent="."]
+[node name="MessageHintHolder" type="Node2D" parent="." unique_id=1797615363]
 
-[node name="BgMusicPlayer" type="AudioStreamPlayer" parent="."]
+[node name="BgMusicPlayer" type="AudioStreamPlayer" parent="." unique_id=1330463462]
 stream = ExtResource("10_uv07y")
 volume_db = -6.0
 bus = &"BgBus"
 
-[node name="PlayerWinAudioPlayer" type="AudioStreamPlayer" parent="."]
+[node name="PlayerWinAudioPlayer" type="AudioStreamPlayer" parent="." unique_id=1128357714]
 stream = ExtResource("13")
 
-[node name="PlayerLossAudioPlayer" type="AudioStreamPlayer" parent="."]
+[node name="PlayerLossAudioPlayer" type="AudioStreamPlayer" parent="." unique_id=1813480787]
 stream = ExtResource("14")
 
-[node name="RoosterSprite" type="Sprite2D" parent="."]
+[node name="RoosterSprite" type="Sprite2D" parent="." unique_id=1738960781]
 position = Vector2(-150, 117)
 rotation = 0.619299
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3")
 
-[node name="SayBox" parent="." instance=ExtResource("10")]
+[node name="SayBox" parent="." unique_id=1788753231 instance=ExtResource("10")]
 position = Vector2(150, 125)
 
-[node name="ChickSprite" type="Sprite2D" parent="."]
+[node name="ChickSprite" type="Sprite2D" parent="." unique_id=225119764]
 position = Vector2(400, -100)
 texture = ExtResource("15")
 
-[node name="ChickAnimationPlayer" type="AnimationPlayer" parent="ChickSprite"]
-libraries = {
-&"": SubResource("AnimationLibrary_mw3bw")
-}
+[node name="ChickAnimationPlayer" type="AnimationPlayer" parent="ChickSprite" unique_id=553130775]
+libraries/ = SubResource("AnimationLibrary_mw3bw")
 
-[node name="RatSprite" type="Sprite2D" parent="."]
+[node name="RatSprite" type="Sprite2D" parent="." unique_id=1595638412]
 position = Vector2(500, 800)
 texture = ExtResource("16")
 
